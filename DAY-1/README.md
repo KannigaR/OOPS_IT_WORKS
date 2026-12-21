@@ -71,7 +71,7 @@ A Turtle Graphics window will open and draw the heart.
 
 ## 📸 Output
 
-*(Add a output folder)*
+*(Added a output folder)*
 
 ---
 
